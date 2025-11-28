@@ -25,6 +25,11 @@ const routes =[
         name:'page2',
         component:()=>import('../views/Page2.vue')
       },
+      {
+        path:'/ticket',
+        name:'ticket',
+        component:()=>import('../views/ticket/Ticket.vue')
+      },
     ]
   },
   {
