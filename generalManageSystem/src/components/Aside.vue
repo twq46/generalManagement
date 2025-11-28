@@ -61,6 +61,13 @@ const list =[
     url:'UserManage/UserManage'
   },
   {
+    path:'/ticket',
+    name:'ticket',
+    label:'工单管理',
+    icon:'document',
+    url:'Ticket/Ticket'
+  },
+  {
     label:'其他',
     icon:'location',
     children:[
